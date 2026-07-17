@@ -6,3 +6,4 @@ Created on Fri Jul 17 10:42:47 2026
 """
 
  #versão 1
+ #versão 2
